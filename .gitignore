@@ -1,0 +1,53 @@
+# Configuration with credentials (only config.toml.example is versioned)
+config.toml
+config.local.toml
+*.local.toml
+.env
+.env.*
+!.env.example
+
+# Secrets and keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.token
+secrets/
+credentials*
+
+# Devenv / direnv
+.devenv*
+.venv*
+venv/
+devenv.local.nix
+devenv.local.yaml
+.direnv
+.envrc
+
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# pre-commit
+.pre-commit-config.yaml
+
+# Logs and local output
+*.log
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Generated manual exports
+*.docx

@@ -1,0 +1,8 @@
+base_url = "https://<base_api_url>"
+
+[oidc]
+realm = "realm"
+username = "username"
+password= "password"
+client_id = "client_id"
+scope = "openid" # This is the default value if not provided
